@@ -2,12 +2,13 @@
 
 ## Supported Versions
 
-This repository has no versioned releases. Fixes land on `main` only.
+Fixes land on `main` and ship in the next release. Older releases get no
+separate fixes.
 
 | Version | Supported |
 |---|---|
-| `main` (latest commit) | Yes |
-| Older commits | No |
+| Latest release and `main` | Yes |
+| Older releases | No |
 
 ## Reporting a Vulnerability
 
@@ -19,7 +20,7 @@ Report them privately with GitHub's
 
 Include what you can of:
 
-- the affected file or skill, and the commit you saw it in;
+- the affected file or skill, and the release or commit you saw it in;
 - steps to reproduce, and the agent tool and shell used;
 - the impact, and a suggested fix if you have one.
 

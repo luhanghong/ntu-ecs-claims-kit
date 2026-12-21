@@ -51,7 +51,7 @@ NTU EXPENSE CLAIM SYSTEM（ECS）报销单的工作区工具包。其中的智�
 4. 运行 `ecs-prepare-claim` 技能：识别每条记录，重命名为 `YYYY-MM-DD-Record-ID.ext`，移入报销单目录，并更新 `claim-summary.md`；确认它提出的报销理由和单据类型。
 5. 先在 ECS 中自行新建报销单，再运行 `ecs-add-expenses` 技能将报销单录入其中，并核对条数与总额。该技能不会新建报销单，只有在你明确要求时才会提交。
 
-通过模板创建的副本不会收到后续更新。要更新时，请用本仓库当前的 `.agents/skills/` 和 `AGENTS.md` 替换副本中的对应内容；技能依赖 `AGENTS.md` 中定义的术语。
+通过模板创建的副本不会收到后续更新。[Releases](https://github.com/rohanhong/ntu-ecs-claims-kit/releases) 说明每个版本的改动以及更新时需要做什么。要更新时，请用最新版本的 `.agents/skills/` 和 `AGENTS.md` 替换副本中的对应内容；技能依赖 `AGENTS.md` 中定义的术语。版本号为 0.x 期间，次版本更新可能会改变报销单结构或规则。
 
 ## 📦 项目结构
 

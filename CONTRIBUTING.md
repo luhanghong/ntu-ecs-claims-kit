@@ -16,8 +16,8 @@ Report security or privacy problems privately as described in
 
 ## Ways to Contribute
 
-- **Report a problem**: open an issue naming the skill and step, the agent tool
-  you used, what happened, and what you expected. When an ECS page behaves
+- **Report a problem**: open an issue naming the release or commit, the skill
+  and step, the agent tool you used, what happened, and what you expected. When an ECS page behaves
   differently from the skill, describe what you saw, with personal data removed
   from any screenshot.
 - **Suggest a change**: open an issue first for a change to the claim layout
