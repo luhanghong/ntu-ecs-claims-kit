@@ -1,0 +1,101 @@
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../../.github/assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../../.github/assets/banner-light.svg">
+  <img alt="ntu-ecs-claims-kit" src="../../.github/assets/banner-light.svg" width="270">
+</picture>
+
+<h1>🧾 NTU ECS 报销工具包</h1>
+
+<p><b>用智能体技能把原始收据整理成 NTU EXPENSE CLAIM SYSTEM（ECS）报销单，并替你录入</b></p>
+
+<p>
+  <a href="../../LICENSE"><img alt="License" src="https://img.shields.io/badge/license-MIT-green"></a>
+  <a href="https://www.python.org"><img alt="Python" src="https://img.shields.io/badge/python-3.14-3776AB?logo=python&logoColor=white"></a>
+  <a href="https://agents.md"><img alt="AGENTS.md" src="https://img.shields.io/badge/AGENTS.md-ready-24292f"></a>
+  <a href="https://agentskills.io"><img alt="Agent Skills" src="https://img.shields.io/badge/Agent%20Skills-open%20format-8250df"></a>
+</p>
+
+<p>🌐 <a href="../../README.md">English</a> | <b>简体中文</b></p>
+
+</div>
+
+NTU EXPENSE CLAIM SYSTEM（ECS）报销单的工作区工具包。其中的智能体技能负责识别并归档每张收据，为每个报销单写一份 Markdown 汇总，并通过你自己已登录的浏览器会话将报销单录入 ECS。
+
+> [!IMPORTANT]
+> 这是非官方项目，与南洋理工大学没有隶属关系，也未获其认可。你须对自己提交的内容负责，并遵守学校的财务与 IT 政策。
+
+> [!WARNING]
+> 收据属于个人数据。公开仓库的 fork 同样是公开的，因此切勿用 fork 存放报销单。请按“快速开始”所述，在**私有**副本中使用。
+>
+> 你的智能体工具会读取收据，因此收据内容会传给你所用 AI 模型的服务商。开始之前，请先确认你可以分享这些内容。
+
+## ✨ 亮点
+
+- 🧾 **每条记录一个文件**：每张收据只保留一份可直接提交的文件，命名为 `YYYY-MM-DD-Record-ID.ext`，放在报销单根目录；不同的记录绝不合并。
+- 📋 **每个报销单一份汇总**：`claim-summary.md` 记录报销单总计，每张收据占一行，可直接录入 ECS。
+- ✅ **由你掌控**：每条报销理由和单据类型都由你确认，报销单由你在 ECS 中新建；没有你的明确要求，绝不提交。
+- 🤖 **覆盖全流程的技能**：`ecs-prepare-claim` 从原始收据构建报销单，`ecs-add-expenses` 将其录入 ECS 并核对条数与总额。
+
+## 🚀 快速开始
+
+> [!NOTE]
+> 这些技能需要能读取 `AGENTS.md` 与 `.agents/skills` 的智能体工具，以及 git 2.22 或更高版本。准备报销单需要能读取 PDF 和图片，并能转换 HEIC 照片；录入报销单需要已登录 ECS 的浏览器会话。两个技能共用的报销单检查脚本需要 Python 3.10 或更高版本。
+>
+> 在 Windows 上，请开启开发者模式，并用 `git clone -c core.symlinks=true <url>` 克隆；否则 `.claude/skills` 链接会被检出为普通文件，Claude Code 将找不到技能。
+
+1. 在 GitHub 上选择 **Use this template > Create a new repository**，将可见性设为 **Private**，然后克隆你的副本。
+2. git 默认忽略报销单，因此不会保存它们的副本，请自行备份。如果要改为在私有副本中跟踪它们，请删除 `claims/.gitignore`；要跟踪你自己的规则，请删除 `config/.gitignore`。
+3. 将原始收据放入 `_inbox/`。
+4. 运行 `ecs-prepare-claim` 技能：识别每条记录，重命名为 `YYYY-MM-DD-Record-ID.ext`，移入报销单目录，并更新 `claim-summary.md`；确认它提出的报销理由和单据类型。
+5. 先在 ECS 中自行新建报销单，再运行 `ecs-add-expenses` 技能将报销单录入其中，并核对条数与总额。该技能不会新建报销单，只有在你明确要求时才会提交。
+
+通过模板创建的副本不会收到后续更新。要更新时，请用本仓库当前的 `.agents/skills/` 和 `AGENTS.md` 替换副本中的对应内容；技能依赖 `AGENTS.md` 中定义的术语。
+
+## 📦 项目结构
+
+| 路径 | 用途 |
+|---|---|
+| `claims/YYYY-MM-DD/` | 一个报销单，以 ISO 格式的报销日期命名；包含所有规范收据及 `claim-summary.md`；由技能创建，由 `claims/.gitignore` 设为忽略 |
+| `_inbox/` | 原始收据的暂存区，在识别和重命名之前存放于此 |
+| `config/local-rules.md` | 可选：你的长期决定，例如看似重复但并非重复的费用；可复制 `config/local-rules.example.md` 开始编写 |
+| `AGENTS.md` | 共享的智能体指令；`CLAUDE.md` 只导入它 |
+| `environment.yml` | 本仓库 Python 环境（`ntu-ecs-claims-kit_env_py314`）的 conda 规格文件 |
+| `.agents/skills/` | ECS 技能（`ecs-prepare-claim`、`ecs-add-expenses`） |
+| `.claude/skills` | 指向 `.agents/skills` 的链接，供 Claude Code 使用 |
+
+每个报销单在其根目录下为每条记录保留一份可直接提交的文件，不创建 `source/` 或 `submission/` 子目录。完整规则见 `.agents/skills/ecs-prepare-claim/SKILL.md`。
+
+## 🧩 约定
+
+- 提交与分支遵循 `.gitmessage`（`Workflow: github-flow`，`Adopted: Variant C`）。每个克隆需执行一次 `git config commit.template .gitmessage`。
+- `ECS` 是固定缩写，不要展开或改写。
+
+## 📚 文档
+
+| 主题 | 位置 |
+|---|---|
+| 智能体指令、目录布局、技能编写 | [`AGENTS.md`](../../AGENTS.md) |
+| 报销单布局、命名与汇总规则 | [`ecs-prepare-claim`](../../.agents/skills/ecs-prepare-claim/SKILL.md) |
+| 将报销单录入 ECS | [`ecs-add-expenses`](../../.agents/skills/ecs-add-expenses/SKILL.md) |
+| 报销单汇总模板 | [`assets/claim-summary.md`](../../.agents/skills/ecs-prepare-claim/assets/claim-summary.md) |
+| 提交格式、工作流变体、分支命名 | [`.gitmessage`](../../.gitmessage) |
+
+## 🤝 参与贡献
+
+欢迎提交 issue 和 pull request。请先阅读[贡献指南](CONTRIBUTING.zh-CN.md)，并且切勿包含真实收据或报销数据。
+
+## 🙏 致谢
+
+本仓库基于以下开放格式：
+
+- [AGENTS.md](https://agents.md)：智能体指令的开放格式。
+- [Agent Skills](https://agentskills.io)：技能的开放格式。
+- [Conventional Commits](https://www.conventionalcommits.org)：提交格式的基础。
+
+## ⚖️ 法律信息
+
+- **许可**：[MIT](../../LICENSE)
+- **行为准则**：[Contributor Covenant 3.0](../../CODE_OF_CONDUCT.md)
+- **安全**：请按 [SECURITY.md](../../SECURITY.md) 私下报告问题

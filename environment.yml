@@ -1,0 +1,10 @@
+# Conda environment for this repository.
+#   Create:   conda env create -f environment.yml
+#   Activate: conda activate ntu-ecs-claims-kit_env_py314
+#   Update:   conda env update -f environment.yml --prune   (after editing dependencies)
+name: ntu-ecs-claims-kit_env_py314
+channels:
+  - conda-forge
+dependencies:
+  - python=3.14
+  # add project packages here; pip-only deps go under a "- pip:" block

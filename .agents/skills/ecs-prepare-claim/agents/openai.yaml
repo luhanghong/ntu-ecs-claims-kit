@@ -1,0 +1,7 @@
+interface:
+  display_name: "ECS Prepare Claim"
+  short_description: "Prepare canonical ECS receipts and Claim summaries"
+  default_prompt: "Use $ecs-prepare-claim to prepare this ECS Claim with one canonical receipt file per record, identify each record's Receipt Type and related IDs, and obtain one batch approval for the receipt-specific reasons and Receipt Types before writing them."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,4 @@
+# Claims are personal data, so they are ignored by default; this file keeps
+# the directory. Delete it only in a PRIVATE copy that should track its claims.
+*
+!.gitignore

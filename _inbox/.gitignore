@@ -1,0 +1,3 @@
+# Raw receipts are staged here and never tracked; this file keeps the directory.
+*
+!.gitignore

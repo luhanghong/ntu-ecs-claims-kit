@@ -1,0 +1,6 @@
+# Your own settings are personal, so they are ignored by default; only this
+# file and the example are tracked. Delete this file only in a PRIVATE copy
+# that should track its settings.
+*
+!.gitignore
+!local-rules.example.md

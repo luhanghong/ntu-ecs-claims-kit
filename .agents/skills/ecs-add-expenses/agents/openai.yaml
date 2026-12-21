@@ -1,0 +1,4 @@
+interface:
+  display_name: "ECS Add Expenses"
+  short_description: "Enter, correct, and audit expenses in NTU ECS"
+  default_prompt: "Use $ecs-add-expenses to enter the approved expense items of this ECS Claim into the claim I created in the NTU Expense Claim System, handle any sent-back correction or pending ECS work, and verify counts and totals without submitting."
