@@ -1,0 +1,55 @@
+name: Report a problem
+description: A skill, the claim checker, or a document does something wrong.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Never include real receipts, claim summaries, or identifiers taken from them (claim IDs, invoice, order, or account numbers, names). Use made-up values such as `GE00000000`, and remove personal data from screenshots. You may write in English or Chinese.
+  - type: input
+    id: version
+    attributes:
+      label: Release or commit
+      description: The release your copy started from or was last updated to.
+      placeholder: v0.1.0
+    validations:
+      required: true
+  - type: dropdown
+    id: part
+    attributes:
+      label: Part
+      options:
+        - ecs-prepare-claim (preparing a claim)
+        - ecs-add-expenses (working in ECS)
+        - check_claim.py (the claim checker)
+        - Documentation
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: tool
+    attributes:
+      label: Agent tool and operating system
+      placeholder: Claude Code on Windows 11
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+      description: Name the step, and what you asked the agent to do. When an ECS page behaves differently from the skill, describe what the page did.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: checkboxes
+    id: no-real-data
+    attributes:
+      label: No real data
+      options:
+        - label: This issue holds no real receipt, claim data, or personal data.
+          required: true
