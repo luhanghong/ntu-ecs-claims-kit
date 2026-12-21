@@ -76,9 +76,12 @@ the claim into ECS through your own signed-in browser session.
    enter the claim into it and reconcile counts and totals. The skill never
    creates a claim, and submits one only on your explicit request.
 
-A copy made from the template does not receive later changes. To update it,
-replace its `.agents/skills/` and `AGENTS.md` with the current ones from this
-repository; the skills rely on terms that `AGENTS.md` defines.
+A copy made from the template does not receive later changes. The
+[releases](https://github.com/rohanhong/ntu-ecs-claims-kit/releases) say what
+changed and what to do when updating. To update, replace the `.agents/skills/`
+and `AGENTS.md` of your copy with those of the latest release; the skills rely
+on terms that `AGENTS.md` defines. While the version is 0.x, a minor release
+can change the claim layout or the rules.
 
 ## 📦 Project Structure
 

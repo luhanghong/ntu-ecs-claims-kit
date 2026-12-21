@@ -36,7 +36,8 @@ repository:
 
 # "Include in the home page" toggles. The Settings App cannot manage
 # these; set them by hand. Recorded here so the intended state is known.
-#   Releases:    shown
+#   Releases:    shown (ruleset "protect-release-tags": tags matching v*
+#                cannot be moved or deleted, with an empty bypass list)
 #   Deployments: hidden
 #   Packages:    shown
 #
