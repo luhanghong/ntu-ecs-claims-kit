@@ -1,5 +1,5 @@
 # GitHub repository settings: the "About" panel, the template flag,
-# and the merge methods.
+# the merge methods, and the protection of main.
 #
 # This file is the recorded source of truth. GitHub itself does not read
 # it: apply changes by hand (repository page, gear icon next to "About",
@@ -42,3 +42,16 @@ repository:
 #
 # Also set by hand: Settings > Advanced Security > Private vulnerability
 # reporting, enabled (SECURITY.md links to it).
+#
+# Ruleset "protect-main" (Settings > Rules > Rulesets), active on the
+# default branch with an empty bypass list, so it binds admins too. It is
+# a comment because the Settings App's ruleset format is not yet stable.
+#   Restrict deletions:                      on
+#   Block force pushes:                      on
+#   Require a pull request before merging:   on
+#     Required approvals:                    0 (authors cannot approve their
+#                                            own, and there is one maintainer)
+#     Allowed merge methods:                 squash
+#   Require status checks to pass:           off until the repository has CI
+# Removing personal data from the history (see .gitmessage) needs this
+# ruleset disabled for that one push; enable it again right after.
