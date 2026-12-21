@@ -66,6 +66,15 @@ maintainer's included, goes through a pull request. Force push and history
 rewrite on `main` are forbidden; the only exception is removing personal data
 published by mistake, which the maintainer approves each time.
 
+## Releases
+
+The maintainer publishes releases when merged changes are worth an update; you
+do not need to change a version number or tag anything. While the version is
+0.x, a fix raises the last number, and a new capability or a change to the
+claim layout or the rules raises the middle one. The
+[release notes](https://github.com/rohanhong/ntu-ecs-claims-kit/releases) list
+what changed and what a template copy must do to update.
+
 ## Change Rules
 
 - **Claims**: follow `.agents/skills/ecs-prepare-claim/SKILL.md`: one
