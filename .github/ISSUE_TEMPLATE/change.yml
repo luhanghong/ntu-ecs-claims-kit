@@ -1,0 +1,35 @@
+name: Suggest a change
+description: Propose a change to a skill, the claim layout, or a document.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Never include real receipts, claim summaries, or identifiers taken from them (claim IDs, invoice, order, or account numbers, names). Use made-up values such as `GE00000000`, and remove personal data from screenshots. You may write in English or Chinese.
+  - type: textarea
+    id: need
+    attributes:
+      label: What you need
+      description: The situation the kit does not handle well today.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What you suggest
+      description: A rule that only you need fits in your own config/local-rules.md instead.
+    validations:
+      required: true
+  - type: checkboxes
+    id: contribute
+    attributes:
+      label: Contributing
+      options:
+        - label: I would like to send a pull request for this.
+  - type: checkboxes
+    id: no-real-data
+    attributes:
+      label: No real data
+      options:
+        - label: This issue holds no real receipt, claim data, or personal data.
+          required: true

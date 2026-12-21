@@ -1,0 +1,22 @@
+name: Ask a question
+description: Ask how to use the kit when the README does not answer it.
+labels: [question]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Never include real receipts, claim summaries, or identifiers taken from them (claim IDs, invoice, order, or account numbers, names). Use made-up values such as `GE00000000`, and remove personal data from screenshots. You may write in English or Chinese.
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: Say what you want to do, and what you have tried.
+    validations:
+      required: true
+  - type: checkboxes
+    id: no-real-data
+    attributes:
+      label: No real data
+      options:
+        - label: This issue holds no real receipt, claim data, or personal data.
+          required: true
