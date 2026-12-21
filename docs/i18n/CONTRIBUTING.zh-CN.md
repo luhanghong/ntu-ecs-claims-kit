@@ -42,6 +42,10 @@ conda activate ntu-ecs-claims-kit_env_py314
 
 工作流为 `github-flow`（见 `.gitmessage`）：对 `main` 的每项改动都通过 pull request 进行，维护者也不例外。禁止对 `main` 强制推送或改写历史；唯一的例外是移除误公开的个人数据，且每次都须由维护者批准。
 
+## 版本发布
+
+当已合并的改动值得更新时，由维护者发布新版本；你无需修改版本号或打标签。版本号为 0.x 期间，修复会提升末位数字，新增功能或改变报销单结构、规则会提升中间数字。[更新说明](https://github.com/rohanhong/ntu-ecs-claims-kit/releases)列出每个版本的改动，以及模板副本更新时需要做什么。
+
 ## 改动规则
 
 - **报销单**：遵循 `.agents/skills/ecs-prepare-claim/SKILL.md`：每条记录在报销单根目录保留一份规范文件，命名为 `YYYY-MM-DD-Record-ID.ext`；不同的记录绝不合并；每个报销单一份 `claim-summary.md`。
