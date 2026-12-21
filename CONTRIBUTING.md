@@ -23,8 +23,8 @@ Report security or privacy problems privately as described in
 - **Suggest a change**: open an issue first for a change to the claim layout
   or the skills, so the approach can be agreed before it is made.
 - **Pull requests**: welcome from anyone, from a fork that holds no claims.
-  Small fixes need no issue first. Your contribution is licensed under the
-  project's [MIT license](LICENSE).
+  Small fixes need no issue first.
+- **Ask a question**: open an issue; there is no separate forum.
 
 ## Development Setup
 
@@ -46,8 +46,8 @@ conda env create -f environment.yml
 conda activate ntu-ecs-claims-kit_env_py314
 ```
 
-There are no build or test commands; the checks under Before You Commit
-replace them.
+There are no build or test commands; the checks under Before You Open a
+Pull Request replace them.
 
 ## Workflow
 
@@ -56,7 +56,8 @@ replace them.
    `bugfix/receipt-type-rule`.
 2. Make one logical change per pull request, and complete the checks below.
 3. Open a pull request against `main`. Its title follows the `.gitmessage`
-   format, `<type>(<scope>): <subject>`.
+   format, `<type>(<scope>): <subject>`. Say what changed and why, and link the
+   issue it resolves.
 4. The maintainer reviews it and squash-merges it: the pull request becomes one
    commit on `main`, using its title and description. Commits inside your
    branch need no particular format.
@@ -94,7 +95,14 @@ what changed and what a template copy must do to update.
   in the same change set, including `README.md` and every translation in
   `docs/i18n/`.
 
-## Before You Commit
+## AI-Assisted Contributions
+
+You may use AI tools, and you need not say so. You are responsible for the
+change as if you had written it yourself: read it, understand it, and check that
+it holds no real claim data. Do not list an AI tool as a co-author
+(`.gitmessage`).
+
+## Before You Open a Pull Request
 
 - [ ] No real receipt, claim summary, or identifier appears in the change or its
       commit messages.
@@ -105,3 +113,7 @@ what changed and what a template copy must do to update.
       prints nothing.
 - [ ] README and CONTRIBUTING files agree with their translations.
 - [ ] The pull request title follows `.gitmessage`.
+
+## License
+
+Contributions are accepted under the project's [MIT license](LICENSE).
