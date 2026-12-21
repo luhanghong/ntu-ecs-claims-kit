@@ -29,6 +29,8 @@ Include what you can of:
 - An acknowledgement in the private report. This is a single-maintainer
   project, so responses are best effort.
 - Updates in the same report as the problem is fixed.
+- Coordinated disclosure once a fix is released, with credit to you unless you
+  prefer otherwise.
 - A fix on `main`. Personal data published by mistake is also
   removed from the history. Copies others have already made cannot be recalled.
 

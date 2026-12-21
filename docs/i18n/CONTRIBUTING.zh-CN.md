@@ -13,7 +13,8 @@
 
 - **反馈问题**：提交 issue，写明版本或提交、技能与步骤、所用的智能体工具、实际结果和预期结果。ECS 页面的行为与技能描述不符时，请说明你看到的情况，并去除截图中的个人数据。
 - **提出建议**：涉及报销单布局或技能的改动，请先开 issue，在动手前商定方案。
-- **Pull request**：欢迎任何人从不含报销单的 fork 提交。小修正无需先开 issue。你的贡献将按本项目的 [MIT 许可证](../../LICENSE)授权。
+- **Pull request**：欢迎任何人从不含报销单的 fork 提交。小修正无需先开 issue。
+- **提问**：直接提交 issue；本项目没有单独的论坛。
 
 ## 开发环境
 
@@ -31,13 +32,13 @@ conda env create -f environment.yml
 conda activate ntu-ecs-claims-kit_env_py314
 ```
 
-本仓库没有构建或测试命令，由“提交前检查”中的各项代替。
+本仓库没有构建或测试命令，由“提交 pull request 前的检查”中的各项代替。
 
 ## 工作流程
 
 1. 在你的 fork 中，按 `.gitmessage` 的 Branch Naming 一节（`Adopted: Variant C`）创建分支，例如 `bugfix/receipt-type-rule`。
 2. 每个 pull request 只包含一项逻辑改动，并完成下方的检查。
-3. 向 `main` 发起 pull request，标题遵循 `.gitmessage` 格式 `<type>(<scope>): <subject>`。
+3. 向 `main` 发起 pull request，标题遵循 `.gitmessage` 格式 `<type>(<scope>): <subject>`。请说明改了什么、为什么改，并链接它解决的 issue。
 4. 维护者审阅后以 squash 方式合并：整个 pull request 成为 `main` 上的一个提交，使用其标题和描述。你分支内的各个提交无需遵循特定格式。
 
 工作流为 `github-flow`（见 `.gitmessage`）：对 `main` 的每项改动都通过 pull request 进行，维护者也不例外。禁止对 `main` 强制推送或改写历史；唯一的例外是移除误公开的个人数据，且每次都须由维护者批准。
@@ -55,10 +56,18 @@ conda activate ntu-ecs-claims-kit_env_py314
 - **单一来源**：只编辑规范文件（`AGENTS.md`、`.agents/skills`），不要编辑适配文件（`CLAUDE.md`、`.claude/skills`）。
 - **文档随改动更新**：改动使某份文档失准时，在同一改动集中修正它，包括 `README.md` 及 `docs/i18n/` 中的每份译文。
 
-## 提交前检查
+## AI 辅助贡献
+
+你可以使用 AI 工具，也无需说明。你须像对待自己亲手编写的内容一样对改动负责：通读并理解它，并确认其中没有真实报销数据。不要将 AI 工具列为共同作者（见 `.gitmessage`）。
+
+## 提交 pull request 前的检查
 
 - [ ] 改动及其提交信息中没有真实收据、报销单汇总或标识信息。
 - [ ] 修改 `check_claim.py` 后，已在虚构的报销单或你私有副本中的报销单上正确运行。
 - [ ] 除 README 和 CONTRIBUTING 文件外没有非 ASCII 文本：`LC_ALL=C git grep -nI --untracked '[^[:print:][:space:]]' -- . ':!README.md' ':!CONTRIBUTING.md' ':!docs/i18n'` 没有输出。
 - [ ] README 和 CONTRIBUTING 文件与其译文一致。
 - [ ] Pull request 标题遵循 `.gitmessage`。
+
+## 许可
+
+贡献按本项目的 [MIT 许可证](../../LICENSE)接受。
