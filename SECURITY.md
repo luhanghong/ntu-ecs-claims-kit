@@ -16,7 +16,7 @@ Please do not describe security or privacy problems in issues, discussions,
 or pull requests.
 
 Report them privately with GitHub's
-[private vulnerability reporting](https://github.com/rohanhong/ntu-ecs-claims-kit/security/advisories/new).
+[private vulnerability reporting](https://github.com/luhanghong/ntu-ecs-claims-kit/security/advisories/new).
 
 Include what you can of:
 

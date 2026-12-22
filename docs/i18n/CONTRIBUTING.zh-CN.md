@@ -45,7 +45,7 @@ conda activate ntu-ecs-claims-kit_env_py314
 
 ## 版本发布
 
-当已合并的改动值得更新时，由维护者发布新版本；你无需修改版本号或打标签。版本号为 0.x 期间，修复会提升末位数字，新增功能或改变报销单结构、规则会提升中间数字。[更新说明](https://github.com/rohanhong/ntu-ecs-claims-kit/releases)列出每个版本的改动，以及模板副本更新时需要做什么。
+当已合并的改动值得更新时，由维护者发布新版本；你无需修改版本号或打标签。版本号为 0.x 期间，修复会提升末位数字，新增功能或改变报销单结构、规则会提升中间数字。[更新说明](https://github.com/luhanghong/ntu-ecs-claims-kit/releases)列出每个版本的改动，以及模板副本更新时需要做什么。
 
 ## 改动规则
 
