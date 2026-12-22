@@ -11,12 +11,12 @@
 <p><b>用智能体技能把原始收据整理成 NTU EXPENSE CLAIM SYSTEM（ECS）报销单，并替你录入</b></p>
 
 <p>
-  <a href="../../LICENSE"><img alt="License" src="https://img.shields.io/github/license/rohanhong/ntu-ecs-claims-kit"></a>
-  <a href="https://github.com/rohanhong/ntu-ecs-claims-kit/releases"><img alt="Release" src="https://img.shields.io/github/v/release/rohanhong/ntu-ecs-claims-kit"></a>
+  <a href="../../LICENSE"><img alt="License" src="https://img.shields.io/github/license/luhanghong/ntu-ecs-claims-kit"></a>
+  <a href="https://github.com/luhanghong/ntu-ecs-claims-kit/releases"><img alt="Release" src="https://img.shields.io/github/v/release/luhanghong/ntu-ecs-claims-kit"></a>
   <a href="https://www.python.org"><img alt="Python" src="https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white"></a>
-  <a href="https://github.com/rohanhong/ntu-ecs-claims-kit/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/rohanhong/ntu-ecs-claims-kit"></a>
+  <a href="https://github.com/luhanghong/ntu-ecs-claims-kit/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/luhanghong/ntu-ecs-claims-kit"></a>
   <a href="CONTRIBUTING.zh-CN.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-brightgreen"></a>
-  <a href="https://github.com/rohanhong/ntu-ecs-claims-kit/generate"><img alt="Use this template" src="https://img.shields.io/badge/use%20this-template-2ea44f?logo=github"></a>
+  <a href="https://github.com/luhanghong/ntu-ecs-claims-kit/generate"><img alt="Use this template" src="https://img.shields.io/badge/use%20this-template-2ea44f?logo=github"></a>
   <a href="https://agents.md"><img alt="AGENTS.md" src="https://img.shields.io/badge/AGENTS.md-ready-24292f"></a>
   <a href="https://agentskills.io"><img alt="Agent Skills" src="https://img.shields.io/badge/Agent%20Skills-open%20format-8250df"></a>
 </p>
@@ -57,7 +57,7 @@
    <summary>使用 GitHub CLI</summary>
 
    ```bash
-   gh repo create my-ecs-claims --private --template rohanhong/ntu-ecs-claims-kit
+   gh repo create my-ecs-claims --private --template luhanghong/ntu-ecs-claims-kit
    gh repo clone my-ecs-claims -- -c core.symlinks=true
    ```
 
@@ -128,7 +128,7 @@ python .agents/skills/ecs-prepare-claim/scripts/check_claim.py claims/2026-01-31
 <details>
 <summary>如何更新我的副本？</summary>
 
-通过模板创建的副本不会收到后续更新。[Releases](https://github.com/rohanhong/ntu-ecs-claims-kit/releases) 说明每个版本的改动以及更新时需要做什么。要更新时，请用最新版本的 `.agents/skills/` 和 `AGENTS.md` 替换副本中的对应内容；技能依赖 `AGENTS.md` 中定义的术语。版本号为 0.x 期间，次版本更新可能会改变报销单结构或规则。
+通过模板创建的副本不会收到后续更新。[Releases](https://github.com/luhanghong/ntu-ecs-claims-kit/releases) 说明每个版本的改动以及更新时需要做什么。要更新时，请用最新版本的 `.agents/skills/` 和 `AGENTS.md` 替换副本中的对应内容；技能依赖 `AGENTS.md` 中定义的术语。版本号为 0.x 期间，次版本更新可能会改变报销单结构或规则。
 
 </details>
 
@@ -175,10 +175,10 @@ rm .claude/skills && git checkout -- .claude/skills
 
 ## ⭐ 星标历史
 
-<a href="https://www.star-history.com/#rohanhong/ntu-ecs-claims-kit&Date">
+<a href="https://www.star-history.com/#luhanghong/ntu-ecs-claims-kit&Date">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=rohanhong/ntu-ecs-claims-kit&type=Date&theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=rohanhong/ntu-ecs-claims-kit&type=Date">
-    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=rohanhong/ntu-ecs-claims-kit&type=Date" width="600">
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=luhanghong/ntu-ecs-claims-kit&type=Date&theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=luhanghong/ntu-ecs-claims-kit&type=Date">
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=luhanghong/ntu-ecs-claims-kit&type=Date" width="600">
   </picture>
 </a>

@@ -16,4 +16,4 @@ Closes #
 - [ ] No real receipt, claim data, or personal data is in the change, its commits, or this description.
 - [ ] I have read and understood the whole change, including any part an AI tool wrote.
 - [ ] Documents and their translations in `docs/i18n/` match the change.
-- [ ] The checks in [CONTRIBUTING.md](https://github.com/rohanhong/ntu-ecs-claims-kit/blob/main/CONTRIBUTING.md#before-you-open-a-pull-request) pass.
+- [ ] The checks in [CONTRIBUTING.md](https://github.com/luhanghong/ntu-ecs-claims-kit/blob/main/CONTRIBUTING.md#before-you-open-a-pull-request) pass.
