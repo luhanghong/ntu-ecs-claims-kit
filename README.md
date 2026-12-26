@@ -189,7 +189,7 @@ rm .claude/skills && git checkout -- .claude/skills
 | Entering a claim into ECS | [`ecs-add-expenses`](.agents/skills/ecs-add-expenses/SKILL.md) |
 | Example of local rules | [`config/local-rules.example.md`](config/local-rules.example.md) |
 | Claim summary template | [`assets/claim-summary.md`](.agents/skills/ecs-prepare-claim/assets/claim-summary.md) |
-| Commit format, workflow variant, branch naming | [`.gitmessage`](.gitmessage) |
+| Branches and commits | [`CONTRIBUTING.md`](CONTRIBUTING.md) |
 
 ## 🤝 Contributing
 

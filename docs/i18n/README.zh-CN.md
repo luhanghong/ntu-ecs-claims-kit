@@ -153,7 +153,7 @@ rm .claude/skills && git checkout -- .claude/skills
 | 将报销单录入 ECS | [`ecs-add-expenses`](../../.agents/skills/ecs-add-expenses/SKILL.md) |
 | 自定义规则示例 | [`config/local-rules.example.md`](../../config/local-rules.example.md) |
 | 报销单汇总模板 | [`assets/claim-summary.md`](../../.agents/skills/ecs-prepare-claim/assets/claim-summary.md) |
-| 提交格式、工作流变体、分支命名 | [`.gitmessage`](../../.gitmessage) |
+| 分支与提交 | [`CONTRIBUTING.zh-CN.md`](CONTRIBUTING.zh-CN.md) |
 
 ## 🤝 参与贡献
 

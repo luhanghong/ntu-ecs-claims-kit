@@ -26,7 +26,6 @@
 ```bash
 git clone -c core.symlinks=true https://github.com/<your-account>/ntu-ecs-claims-kit.git
 cd ntu-ecs-claims-kit
-git config commit.template .gitmessage
 # 可选
 conda env create -f environment.yml
 conda activate ntu-ecs-claims-kit_env_py314
@@ -36,12 +35,12 @@ conda activate ntu-ecs-claims-kit_env_py314
 
 ## 工作流程
 
-1. 在你的 fork 中，按 `.gitmessage` 的 Branch Naming 一节（`Adopted: Variant C`）创建分支，例如 `bugfix/receipt-type-rule`。
+1. 在你的 fork 中，创建按 [Conventional Branch](https://conventionalbranch.org/) 命名的分支，例如 `bugfix/receipt-type-rule`。
 2. 每个 pull request 只包含一项逻辑改动，并完成下方的检查。
-3. 向 `main` 发起 pull request，标题遵循 `.gitmessage` 格式 `<type>(<scope>): <subject>`。请说明改了什么、为什么改，并链接它解决的 issue。
+3. 向 `main` 发起 pull request，标题遵循 [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) 格式 `<type>(<scope>): <subject>`。请说明改了什么、为什么改，并链接它解决的 issue。
 4. 维护者审阅后以 squash 方式合并：整个 pull request 成为 `main` 上的一个提交，使用其标题和描述。你分支内的各个提交无需遵循特定格式。
 
-工作流为 `github-flow`（见 `.gitmessage`）：对 `main` 的每项改动都通过 pull request 进行，维护者也不例外。禁止对 `main` 强制推送或改写历史；唯一的例外是移除误公开的个人数据，且每次都须由维护者批准。
+工作流为 GitHub flow：对 `main` 的每项改动都通过 pull request 进行，维护者也不例外。禁止对 `main` 强制推送或改写历史；唯一的例外是移除误公开的个人数据，且每次都须由维护者批准。
 
 ## 版本发布
 
@@ -58,7 +57,7 @@ conda activate ntu-ecs-claims-kit_env_py314
 
 ## AI 辅助贡献
 
-你可以使用 AI 工具，也无需说明。你须像对待自己亲手编写的内容一样对改动负责：通读并理解它，并确认其中没有真实报销数据。不要将 AI 工具列为共同作者（见 `.gitmessage`）。
+你可以使用 AI 工具，也无需说明。你须像对待自己亲手编写的内容一样对改动负责：通读并理解它，并确认其中没有真实报销数据。不要将 AI 工具列为共同作者。
 
 ## 提交 pull request 前的检查
 
@@ -66,7 +65,7 @@ conda activate ntu-ecs-claims-kit_env_py314
 - [ ] 修改 `check_claim.py` 后，已在虚构的报销单或你私有副本中的报销单上正确运行。
 - [ ] 除 README 和 CONTRIBUTING 文件外没有非 ASCII 文本：`LC_ALL=C git grep -nI --untracked '[^[:print:][:space:]]' -- . ':!README.md' ':!CONTRIBUTING.md' ':!docs/i18n'` 没有输出。
 - [ ] README 和 CONTRIBUTING 文件与其译文一致。
-- [ ] Pull request 标题遵循 `.gitmessage`。
+- [ ] Pull request 标题遵循 Conventional Commits。
 
 ## 许可
 

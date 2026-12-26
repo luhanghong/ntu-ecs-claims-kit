@@ -54,5 +54,5 @@ repository:
 #                                            own, and there is one maintainer)
 #     Allowed merge methods:                 squash
 #   Require status checks to pass:           off until the repository has CI
-# Removing personal data from the history (see .gitmessage) needs this
+# Removing personal data from the history (see AGENTS.md) needs this
 # ruleset disabled for that one push; enable it again right after.
