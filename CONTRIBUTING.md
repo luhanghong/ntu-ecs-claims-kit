@@ -40,7 +40,6 @@ Fork the repository on GitHub, then:
 ```bash
 git clone -c core.symlinks=true https://github.com/<your-account>/ntu-ecs-claims-kit.git
 cd ntu-ecs-claims-kit
-git config commit.template .gitmessage
 # optional
 conda env create -f environment.yml
 conda activate ntu-ecs-claims-kit_env_py314
@@ -51,18 +50,19 @@ Pull Request replace them.
 
 ## Workflow
 
-1. Create a branch in your fork, named as the Branch Naming section
-   of `.gitmessage` describes (`Adopted: Variant C`), such as
+1. Create a branch in your fork, named per
+   [Conventional Branch](https://conventionalbranch.org/), such as
    `bugfix/receipt-type-rule`.
 2. Make one logical change per pull request, and complete the checks below.
-3. Open a pull request against `main`. Its title follows the `.gitmessage`
+3. Open a pull request against `main`. Its title follows the
+   [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)
    format, `<type>(<scope>): <subject>`. Say what changed and why, and link the
    issue it resolves.
 4. The maintainer reviews it and squash-merges it: the pull request becomes one
    commit on `main`, using its title and description. Commits inside your
    branch need no particular format.
 
-The workflow is `github-flow` (`.gitmessage`): every change to `main`, the
+The workflow is GitHub flow: every change to `main`, the
 maintainer's included, goes through a pull request. Force push and history
 rewrite on `main` are forbidden; the only exception is removing personal data
 published by mistake, which the maintainer approves each time.
@@ -99,8 +99,7 @@ what changed and what a template copy must do to update.
 
 You may use AI tools, and you need not say so. You are responsible for the
 change as if you had written it yourself: read it, understand it, and check that
-it holds no real claim data. Do not list an AI tool as a co-author
-(`.gitmessage`).
+it holds no real claim data. Do not list an AI tool as a co-author.
 
 ## Before You Open a Pull Request
 
@@ -112,7 +111,7 @@ it holds no real claim data. Do not list an AI tool as a co-author
       `LC_ALL=C git grep -nI --untracked '[^[:print:][:space:]]' -- . ':!README.md' ':!CONTRIBUTING.md' ':!docs/i18n'`
       prints nothing.
 - [ ] README and CONTRIBUTING files agree with their translations.
-- [ ] The pull request title follows `.gitmessage`.
+- [ ] The pull request title follows Conventional Commits.
 
 ## License
 

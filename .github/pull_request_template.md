@@ -1,5 +1,5 @@
 <!--
-Title: <type>(<scope>): <subject>, as .gitmessage describes.
+Title: <type>(<scope>): <subject>, in Conventional Commits format.
 Below: one "- " bullet per change, saying what changed and why. It becomes the
 commit message on main. Never include real receipts or claim data.
 Delete the Closes line when no issue is resolved.

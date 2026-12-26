@@ -47,8 +47,15 @@ handled through the project skills:
 - `ECS` is a fixed abbreviation; do not expand or rewrite it. The claim
   layout and naming rules live in
   `.agents/skills/ecs-prepare-claim/SKILL.md`.
-- Commits and branches follow `.gitmessage` (see its `Workflow:` and
-  `Adopted:` lines); it is normative for commit and merge messages.
+- GitHub flow: every change to `main`, the maintainer's included, goes through
+  a pull request, which is squash-merged. Its title becomes the commit subject
+  and its description the body, so both follow the commit format. Release tags
+  sit on that squash commit. Never force-push or rewrite `main`, except to
+  remove personal data published by mistake, with the maintainer's approval
+  each time.
+- Commit messages follow
+  [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/), and
+  branch names follow [Conventional Branch](https://conventionalbranch.org/).
 - `README.md` and `CONTRIBUTING.md` are canonical English; each translation
   in `docs/i18n/<NAME>.<locale>.md` changes in the same change set. The
   front-page documents, their translations, the header images in
