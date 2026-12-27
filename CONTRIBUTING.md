@@ -58,9 +58,10 @@ Pull Request replace them.
    [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)
    format, `<type>(<scope>): <subject>`. Say what changed and why, and link the
    issue it resolves.
-4. The maintainer reviews it and squash-merges it: the pull request becomes one
-   commit on `main`, using its title and description. Commits inside your
-   branch need no particular format.
+4. The maintainer reviews it and merges it with a merge commit, which uses the
+   pull request's title and description. The commits in your branch join `main`
+   as they are, so each one follows the same format and holds no real data, not
+   even data that a later commit removes.
 
 The workflow is GitHub flow: every change to `main`, the
 maintainer's included, goes through a pull request. Force push and history
@@ -111,7 +112,7 @@ it holds no real claim data. Do not list an AI tool as a co-author.
       `LC_ALL=C git grep -nI --untracked '[^[:print:][:space:]]' -- . ':!README.md' ':!CONTRIBUTING.md' ':!docs/i18n'`
       prints nothing.
 - [ ] README and CONTRIBUTING files agree with their translations.
-- [ ] The pull request title follows Conventional Commits.
+- [ ] The pull request title and every commit message follow Conventional Commits.
 
 ## License
 

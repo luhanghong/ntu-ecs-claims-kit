@@ -48,9 +48,10 @@ handled through the project skills:
   layout and naming rules live in
   `.agents/skills/ecs-prepare-claim/SKILL.md`.
 - GitHub flow: every change to `main`, the maintainer's included, goes through
-  a pull request, which is squash-merged. Its title becomes the commit subject
-  and its description the body, so both follow the commit format. Release tags
-  sit on that squash commit. Never force-push or rewrite `main`, except to
+  a pull request, which is merged with a merge commit. Its title becomes that
+  commit's subject and its description the body, and the branch's own commits
+  join `main` as they are, so all of them follow the commit format. Release tags
+  sit on the merge commit. Never force-push or rewrite `main`, except to
   remove personal data published by mistake, with the maintainer's approval
   each time.
 - Commit messages follow
@@ -65,7 +66,8 @@ handled through the project skills:
   are English and ASCII only.
 - `.github/settings.yml` (the GitHub About panel) is a record GitHub does
   not read: change the file first, then apply it on GitHub by hand; copy a
-  change made on GitHub back into the file.
+  change made on GitHub back into the file. The same holds for the rulesets
+  that protect `main` and the release tags, in `.github/rulesets/<name>.json`.
 - When a change makes a doc inaccurate, fix the doc in the same change set.
 
 ## Layout
