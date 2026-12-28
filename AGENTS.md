@@ -53,21 +53,18 @@ handled through the project skills:
   join `main` as they are, so all of them follow the commit format. Release tags
   sit on the merge commit. Never force-push or rewrite `main`, except to
   remove personal data published by mistake, with the maintainer's approval
-  each time.
+  each time. The ruleset `main` on GitHub binds admins too, so that one push
+  needs it disabled; enable it again right after.
 - Commit messages follow
   [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/), and
   branch names follow [Conventional Branch](https://conventionalbranch.org/).
 - `README.md` and `CONTRIBUTING.md` are canonical English; each translation
   in `docs/i18n/<NAME>.<locale>.md` changes in the same change set. The
-  front-page documents, their translations, the header images in
-  `.github/assets/`, and `.github/settings.yml` change together. README
+  front-page documents, their translations, and the header images in
+  `.github/assets/` change together. README
   files may use emoji; README and CONTRIBUTING files and their translations
   may use non-English text; code, comments, skills, and other in-repo docs
   are English and ASCII only.
-- `.github/settings.yml` (the GitHub About panel) is a record GitHub does
-  not read: change the file first, then apply it on GitHub by hand; copy a
-  change made on GitHub back into the file. The same holds for the rulesets
-  that protect `main` and the release tags, in `.github/rulesets/<name>.json`.
 - When a change makes a doc inaccurate, fix the doc in the same change set.
 
 ## Layout
